@@ -1,0 +1,482 @@
+/* ============================================================
+   CashPilot — Core Design System
+   Premium personal-finance dark theme with glassmorphism
+   ============================================================ */
+
+/* ------------------------------------------------------------
+   1. DESIGN TOKENS (Custom Properties)
+   ------------------------------------------------------------ */
+:root {
+  /* ---- Backgrounds ---- */
+  --bg-primary:    #f4f6f8;             /* Light gray/warm off-white */
+  --bg-secondary:  #ffffff;             /* Pure white for cards */
+  --bg-elevated:   #fafbfd;
+  --bg-surface:    #ffffff;
+  --bg-hover:      #eaedf1;
+  --bg-header-glass: rgba(255, 255, 255, 0.85);
+
+  /* ---- Tier colours (Soft pastel tones, high contrast) ---- */
+  --tier-1: hsl(24,  85%, 50%);         /* Deep Orange  #e67e22 */
+  --tier-2: hsl(45,  85%, 44%);         /* Golden Yellow #d4ac0d */
+  --tier-3: hsl(150, 60%, 40%);         /* Emerald green #1b8755 */
+  --tier-4: hsl(215, 60%, 50%);         /* Slate blue  #467bb7 */
+
+  --tier-1-soft: hsla(24,  85%, 50%, 0.08);
+  --tier-2-soft: hsla(45,  85%, 44%, 0.08);
+  --tier-3-soft: hsla(150, 60%, 40%, 0.08);
+  --tier-4-soft: hsla(215, 60%, 50%, 0.08);
+
+  /* ---- Accents (Soft Green and Teal) ---- */
+  --accent-primary:   hsl(150, 60%, 40%);   /* Emerald Green #1b8755 */
+  --accent-secondary: hsl(175, 50%, 43%);   /* Teal Green #27907e */
+  --accent-gradient:  linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+
+  /* ---- Health-score colours ---- */
+  --health-thriving: hsl(150, 60%, 40%);
+  --health-growing:  hsl(175, 50%, 43%);
+  --health-building: hsl(215, 60%, 50%);
+  --health-starting: hsl(35,  75%, 50%);
+
+  /* ---- Semantic ---- */
+  --color-success: hsl(150, 60%, 40%);
+  --color-warning: hsl(35,  75%, 50%);
+  --color-danger:  hsl(350, 70%, 58%);
+  --color-info:    hsl(215, 60%, 50%);
+
+  /* ---- Text (High Contrast Slate) ---- */
+  --text-primary:   #1e293b;            /* Slate-800 */
+  --text-secondary: #475569;            /* Slate-600 */
+  --text-muted:     #64748b;            /* Slate-500 */
+  --text-inverse:   #ffffff;
+
+  /* ---- Borders & dividers ---- */
+  --border-subtle:  #e2e8f0;            /* Slate-200 */
+  --border-default: #cbd5e1;            /* Slate-300 */
+  --border-strong:  #94a3b8;            /* Slate-400 */
+  --border-focus:   var(--accent-primary);
+
+  /* ---- Spacing scale (4px base) ---- */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-7:  28px;
+  --space-8:  32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-14: 56px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* ---- Typography scale ---- */
+  --font-body:    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'DM Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono:    'JetBrains Mono', 'Fira Code', ui-monospace, monospace;
+
+  --text-xs:   0.75rem;    /* 12px */
+  --text-sm:   0.8125rem;  /* 13px */
+  --text-base: 0.875rem;   /* 14px */
+  --text-md:   1rem;       /* 16px */
+  --text-lg:   1.125rem;   /* 18px */
+  --text-xl:   1.25rem;    /* 20px */
+  --text-2xl:  1.5rem;     /* 24px */
+  --text-3xl:  1.875rem;   /* 30px */
+  --text-4xl:  2.25rem;    /* 36px */
+  --text-5xl:  3rem;       /* 48px */
+
+  --leading-tight:  1.2;
+  --leading-normal: 1.5;
+  --leading-loose:  1.75;
+
+  --tracking-tight:  -0.025em;
+  --tracking-normal:  0;
+  --tracking-wide:    0.025em;
+  --tracking-wider:   0.05em;
+
+  /* ---- Font weights ---- */
+  --weight-light:    300;
+  --weight-regular:  400;
+  --weight-medium:   500;
+  --weight-semibold: 600;
+  --weight-bold:     700;
+
+  /* ---- Border radii ---- */
+  --radius-sm:   8px;
+  --radius-md:   12px;
+  --radius-lg:   16px;
+  --radius-xl:   20px;
+  --radius-2xl:  24px;
+  --radius-full: 9999px;
+
+  /* ---- Shadows ---- */
+  --shadow-sm:
+    0 1px 2px  rgba(0, 0, 0, 0.25),
+    0 1px 3px  rgba(0, 0, 0, 0.15);
+  --shadow-md:
+    0 4px 6px  rgba(0, 0, 0, 0.25),
+    0 2px 4px  rgba(0, 0, 0, 0.15);
+  --shadow-lg:
+    0 10px 24px rgba(0, 0, 0, 0.35),
+    0 4px  8px  rgba(0, 0, 0, 0.20);
+  --shadow-xl:
+    0 20px 40px rgba(0, 0, 0, 0.45),
+    0 8px  16px rgba(0, 0, 0, 0.25);
+  --shadow-glow-purple:
+    0 0 20px rgba(124, 92, 231, 0.25),
+    0 0 40px rgba(124, 92, 231, 0.10);
+  --shadow-glow-teal:
+    0 0 20px rgba(46, 196, 160, 0.25),
+    0 0 40px rgba(46, 196, 160, 0.10);
+  --shadow-inset:
+    inset 0 1px 2px rgba(0, 0, 0, 0.30);
+
+  /* ---- Transitions ---- */
+  --ease-out:     cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out:  cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring:  cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --duration-fast:    150ms;
+  --duration-normal:  300ms;
+  --duration-slow:    500ms;
+  --duration-slower:  700ms;
+
+  --transition-colors:   color var(--duration-normal) var(--ease-out),
+                         background-color var(--duration-normal) var(--ease-out),
+                         border-color var(--duration-normal) var(--ease-out);
+  --transition-transform: transform var(--duration-normal) var(--ease-out);
+  --transition-opacity:   opacity var(--duration-normal) var(--ease-out);
+  --transition-shadow:    box-shadow var(--duration-normal) var(--ease-out);
+  --transition-all:       all var(--duration-normal) var(--ease-out);
+
+  /* ---- Z-index scale ---- */
+  --z-base:     1;
+  --z-dropdown: 100;
+  --z-sticky:   200;
+  --z-header:   300;
+  --z-overlay:  400;
+  --z-modal:    500;
+  --z-toast:    600;
+  --z-confetti: 700;
+
+  /* ---- Layout ---- */
+  --container-max: 1200px;
+  --header-height: 64px;
+}
+
+[data-theme="dark"] {
+  /* ---- Backgrounds ---- */
+  --bg-primary:    hsl(222, 30%, 12%);             /* Rich dark blue */
+  --bg-secondary:  hsl(222, 25%, 16%);             /* Darker card bg */
+  --bg-elevated:   hsl(222, 22%, 20%);
+  --bg-surface:    hsl(222, 20%, 24%);
+  --bg-hover:      hsl(222, 18%, 28%);
+  --bg-header-glass: rgba(18, 24, 38, 0.85);
+
+  /* ---- Text (High Contrast Slate in Dark Mode) ---- */
+  --text-primary:   #f8fafc;            /* Slate-50 */
+  --text-secondary: hsl(220, 15%, 68%);            /* Muted Slate */
+  --text-muted:     hsl(220, 12%, 52%);            /* Dim Slate */
+  --text-inverse:   #1e293b;            /* Dark text on light backgrounds */
+
+  /* ---- Borders & dividers ---- */
+  --border-subtle:  rgba(255, 255, 255, 0.10);
+  --border-default: rgba(255, 255, 255, 0.15);
+  --border-strong:  rgba(255, 255, 255, 0.25);
+}
+
+
+
+/* ------------------------------------------------------------
+   2. MODERN CSS RESET
+   ------------------------------------------------------------ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  hanging-punctuation: first last;
+}
+
+body {
+  min-height: 100dvh;
+  line-height: var(--leading-normal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+p,
+h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* Remove all animations / transitions for people who prefer not to see them */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+
+/* ------------------------------------------------------------
+   3. BASE TYPOGRAPHY
+   ------------------------------------------------------------ */
+body {
+  font-family: var(--font-body);
+  font-weight: var(--weight-regular);
+  font-size: var(--text-base);
+  color: var(--text-primary);
+  background-color: var(--bg-primary);
+  /* subtle radial glow anchored top-centre */
+  background-image:
+    radial-gradient(ellipse 60% 40% at 50% 0%, rgba(27, 135, 85, 0.04) 0%, transparent 75%),
+    radial-gradient(ellipse 40% 40% at 80% 10%, rgba(44, 160, 140, 0.03) 0%, transparent 60%);
+  background-attachment: fixed;
+}
+
+[data-theme="dark"] body {
+  background-image:
+    radial-gradient(ellipse 60% 40% at 50% 0%, rgba(27, 135, 85, 0.10) 0%, transparent 75%),
+    radial-gradient(ellipse 40% 40% at 80% 10%, rgba(44, 160, 140, 0.08) 0%, transparent 60%);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+  color: var(--text-primary);
+}
+
+h1 { font-size: var(--text-4xl); }
+h2 { font-size: var(--text-3xl); }
+h3 { font-size: var(--text-2xl); }
+h4 { font-size: var(--text-xl);  }
+h5 { font-size: var(--text-lg);  }
+h6 { font-size: var(--text-md);  }
+
+p {
+  line-height: var(--leading-normal);
+  color: var(--text-secondary);
+}
+
+small {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+strong { font-weight: var(--weight-semibold); }
+
+code, pre {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+}
+
+
+/* ------------------------------------------------------------
+   4. SCROLLBAR STYLING
+   ------------------------------------------------------------ */
+
+/* Webkit (Chrome, Edge, Safari) */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--text-muted);
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--text-muted) transparent;
+}
+
+
+/* ------------------------------------------------------------
+   5. SELECTION STYLING
+   ------------------------------------------------------------ */
+::selection {
+  background: rgba(27, 135, 85, 0.18);
+  color: var(--text-primary);
+}
+
+::-moz-selection {
+  background: rgba(27, 135, 85, 0.18);
+  color: var(--text-primary);
+}
+
+
+/* ------------------------------------------------------------
+   6. FOCUS STYLES (accessible)
+   ------------------------------------------------------------ */
+:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+
+/* ------------------------------------------------------------
+   7. UTILITY CLASSES
+   ------------------------------------------------------------ */
+
+/* Container */
+.cp-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--space-6);
+}
+
+/* Glassmorphism card surface */
+.cp-glass {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02), 0 1px 3px rgba(0, 0, 0, 0.01);
+}
+
+/* Gradient text (purple → blue) */
+.cp-gradient-text {
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Screen-reader only */
+.cp-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Truncate single line */
+.cp-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Hidden (display none) */
+.cp-hidden { display: none !important; }
+
+/* Visually fade out */
+.cp-disabled {
+  opacity: 0.45;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* ------------------------------------------------------------
+   8. RESPONSIVE BREAKPOINTS
+   ------------------------------------------------------------ */
+
+/* ---- Mobile (<640px) ---- */
+@media (max-width: 639px) {
+  :root {
+    --text-4xl: 1.875rem;
+    --text-3xl: 1.5rem;
+    --text-2xl: 1.25rem;
+    --header-height: 56px;
+  }
+
+  .cp-container {
+    padding-inline: var(--space-4);
+  }
+}
+
+/* ---- Tablet (640px – 1024px) ---- */
+@media (min-width: 640px) and (max-width: 1024px) {
+  :root {
+    --text-4xl: 2rem;
+    --text-3xl: 1.75rem;
+  }
+
+  .cp-container {
+    padding-inline: var(--space-6);
+  }
+}
+
+/* ---- Desktop (>1024px) ---- */
+@media (min-width: 1025px) {
+  .cp-container {
+    padding-inline: var(--space-8);
+  }
+}
+
+
+/* ------------------------------------------------------------
+   9. APP ROOT
+   ------------------------------------------------------------ */
+#app {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}

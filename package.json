@@ -1,0 +1,19 @@
+{
+  "name": "cashpilot",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Smart Salary Allocation & Budget Tracker — Take control of your finances with intelligent priority-based spending.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.108.2",
+    "chart.js": "^4.4.0"
+  }
+}

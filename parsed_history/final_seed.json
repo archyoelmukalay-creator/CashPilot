@@ -1,0 +1,857 @@
+{
+  "history": [
+    {
+      "monthKey": "2026-01",
+      "healthScore": 66,
+      "totalIncome": 1500.0,
+      "totalExpenses": 1936.5,
+      "savings": 550.0
+    },
+    {
+      "monthKey": "2026-02",
+      "healthScore": 66,
+      "totalIncome": 1500.0,
+      "totalExpenses": 1719.0,
+      "savings": 550.0
+    },
+    {
+      "monthKey": "2026-03",
+      "healthScore": 63,
+      "totalIncome": 1500.0,
+      "totalExpenses": 1879.0,
+      "savings": 550.0
+    },
+    {
+      "monthKey": "2026-04",
+      "healthScore": 63,
+      "totalIncome": 1500.0,
+      "totalExpenses": 3846.0,
+      "savings": 550.0
+    },
+    {
+      "monthKey": "2026-05",
+      "healthScore": 63,
+      "totalIncome": 1500.0,
+      "totalExpenses": 2000.0,
+      "savings": 550.0
+    }
+  ],
+  "transactions": [
+    {
+      "id": "tx-2026-01-housing",
+      "description": "Rent & Utilities",
+      "amount": 690.0,
+      "category": "housing",
+      "date": "2026-01-01",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-01-groceries",
+      "description": "Groceries",
+      "amount": 350.0,
+      "category": "groceries",
+      "date": "2026-01-03",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-01-transport",
+      "description": "Transport",
+      "amount": 60.0,
+      "category": "transport",
+      "date": "2026-01-10",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-01-utilities",
+      "description": "Phone & Internet",
+      "amount": 16.0,
+      "category": "utilities",
+      "date": "2026-01-05",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-01-insurance",
+      "description": "Health Insurance",
+      "amount": 30.0,
+      "category": "insurance",
+      "date": "2026-01-02",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-01-contributions",
+      "description": "Tithe",
+      "amount": 180.0,
+      "category": "contributions",
+      "date": "2026-01-10",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-01-personal",
+      "description": "Gym for wife",
+      "amount": 40.0,
+      "category": "personal",
+      "date": "2026-01-12",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-01-entertainment",
+      "description": "Entertainment",
+      "amount": 20.0,
+      "category": "entertainment",
+      "date": "2026-01-18",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-01-shopping",
+      "description": "Clothes, beauty, hobbies",
+      "amount": 50.0,
+      "category": "shopping",
+      "date": "2026-01-22",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-01-dining",
+      "description": "Dining out",
+      "amount": 50.0,
+      "category": "dining",
+      "date": "2026-01-15",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-01-personal",
+      "description": "Couple time / surprises",
+      "amount": 50.0,
+      "category": "personal",
+      "date": "2026-01-20",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-01-other",
+      "description": "Flexible buffer",
+      "amount": 100.0,
+      "category": "other",
+      "date": "2026-01-28",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-01-goal-emergency",
+      "description": "Savings - Emergency Fund",
+      "amount": 100.0,
+      "category": "emergency",
+      "date": "2026-01-05",
+      "type": "saving"
+    },
+    {
+      "id": "tx-2026-01-goal-baby",
+      "description": "Savings - Baby Preparation",
+      "amount": 100.0,
+      "category": "baby",
+      "date": "2026-01-05",
+      "type": "saving"
+    },
+    {
+      "id": "tx-2026-01-goal-education",
+      "description": "Savings - Career Development",
+      "amount": 50.0,
+      "category": "education",
+      "date": "2026-01-05",
+      "type": "saving"
+    },
+    {
+      "id": "tx-2026-01-goal-investment",
+      "description": "Savings - Debt Repayment / Investments",
+      "amount": 100.0,
+      "category": "investment",
+      "date": "2026-01-05",
+      "type": "saving"
+    },
+    {
+      "id": "tx-2026-01-goal-travel",
+      "description": "Savings - Travel savings",
+      "amount": 200.0,
+      "category": "travel",
+      "date": "2026-01-05",
+      "type": "saving"
+    },
+    {
+      "id": "tx-2026-01-extra-0",
+      "description": "Nissim Hospital - Appointments",
+      "amount": 160.0,
+      "category": "medical",
+      "date": "2026-01-15",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-01-extra-1",
+      "description": "Nissim Hospital - Checking",
+      "amount": 60.0,
+      "category": "medical",
+      "date": "2026-01-18",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-01-extra-2",
+      "description": "Nissim Hospital - Medical Exams",
+      "amount": 131.5,
+      "category": "medical",
+      "date": "2026-01-20",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-01-extra-3",
+      "description": "Nissim Hospital - Medicines",
+      "amount": 80.0,
+      "category": "medical",
+      "date": "2026-01-22",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-01-extra-4",
+      "description": "Nissim Hospital - Insurance Refund",
+      "amount": -131.0,
+      "category": "medical",
+      "date": "2026-01-25",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-02-housing",
+      "description": "Rent & Utilities",
+      "amount": 690.0,
+      "category": "housing",
+      "date": "2026-02-01",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-02-groceries",
+      "description": "Groceries",
+      "amount": 350.0,
+      "category": "groceries",
+      "date": "2026-02-03",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-02-transport",
+      "description": "Transport",
+      "amount": 60.0,
+      "category": "transport",
+      "date": "2026-02-10",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-02-utilities",
+      "description": "Phone & Internet",
+      "amount": 16.0,
+      "category": "utilities",
+      "date": "2026-02-05",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-02-insurance",
+      "description": "Health Insurance",
+      "amount": 30.0,
+      "category": "insurance",
+      "date": "2026-02-02",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-02-contributions",
+      "description": "Tithe",
+      "amount": 180.0,
+      "category": "contributions",
+      "date": "2026-02-10",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-02-personal",
+      "description": "Gym for wife",
+      "amount": 40.0,
+      "category": "personal",
+      "date": "2026-02-12",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-02-entertainment",
+      "description": "Entertainment",
+      "amount": 20.0,
+      "category": "entertainment",
+      "date": "2026-02-18",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-02-shopping",
+      "description": "Clothes, beauty, hobbies",
+      "amount": 50.0,
+      "category": "shopping",
+      "date": "2026-02-22",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-02-dining",
+      "description": "Dining out",
+      "amount": 50.0,
+      "category": "dining",
+      "date": "2026-02-15",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-02-personal",
+      "description": "Couple time / surprises",
+      "amount": 50.0,
+      "category": "personal",
+      "date": "2026-02-20",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-02-other",
+      "description": "Flexible buffer",
+      "amount": 100.0,
+      "category": "other",
+      "date": "2026-02-28",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-02-goal-emergency",
+      "description": "Savings - Emergency Fund",
+      "amount": 100.0,
+      "category": "emergency",
+      "date": "2026-02-05",
+      "type": "saving"
+    },
+    {
+      "id": "tx-2026-02-goal-baby",
+      "description": "Savings - Baby Preparation",
+      "amount": 100.0,
+      "category": "baby",
+      "date": "2026-02-05",
+      "type": "saving"
+    },
+    {
+      "id": "tx-2026-02-goal-education",
+      "description": "Savings - Career Development",
+      "amount": 50.0,
+      "category": "education",
+      "date": "2026-02-05",
+      "type": "saving"
+    },
+    {
+      "id": "tx-2026-02-goal-investment",
+      "description": "Savings - Debt Repayment / Investments",
+      "amount": 100.0,
+      "category": "investment",
+      "date": "2026-02-05",
+      "type": "saving"
+    },
+    {
+      "id": "tx-2026-02-goal-travel",
+      "description": "Savings - Travel savings",
+      "amount": 200.0,
+      "category": "travel",
+      "date": "2026-02-05",
+      "type": "saving"
+    },
+    {
+      "id": "tx-2026-02-extra-0",
+      "description": "Nissim Hospital - Appointments",
+      "amount": 50.0,
+      "category": "medical",
+      "date": "2026-02-15",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-02-extra-1",
+      "description": "Nissim Hospital - Medicines",
+      "amount": 33.0,
+      "category": "medical",
+      "date": "2026-02-22",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-03-housing",
+      "description": "Rent & Utilities",
+      "amount": 730.0,
+      "category": "housing",
+      "date": "2026-03-01",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-03-groceries",
+      "description": "Groceries",
+      "amount": 350.0,
+      "category": "groceries",
+      "date": "2026-03-03",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-03-transport",
+      "description": "Transport",
+      "amount": 60.0,
+      "category": "transport",
+      "date": "2026-03-10",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-03-utilities",
+      "description": "Phone & Internet",
+      "amount": 16.0,
+      "category": "utilities",
+      "date": "2026-03-05",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-03-insurance",
+      "description": "Health Insurance",
+      "amount": 30.0,
+      "category": "insurance",
+      "date": "2026-03-02",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-03-contributions",
+      "description": "Tithe",
+      "amount": 180.0,
+      "category": "contributions",
+      "date": "2026-03-10",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-03-debt",
+      "description": "DL (Debt/Loan)",
+      "amount": 120.0,
+      "category": "debt",
+      "date": "2026-03-08",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-03-personal",
+      "description": "Gym for wife",
+      "amount": 40.0,
+      "category": "personal",
+      "date": "2026-03-12",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-03-entertainment",
+      "description": "Entertainment",
+      "amount": 20.0,
+      "category": "entertainment",
+      "date": "2026-03-18",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-03-shopping",
+      "description": "Clothes, beauty, hobbies",
+      "amount": 50.0,
+      "category": "shopping",
+      "date": "2026-03-22",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-03-dining",
+      "description": "Dining out",
+      "amount": 50.0,
+      "category": "dining",
+      "date": "2026-03-15",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-03-personal",
+      "description": "Couple time / surprises",
+      "amount": 50.0,
+      "category": "personal",
+      "date": "2026-03-20",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-03-other",
+      "description": "Flexible buffer",
+      "amount": 100.0,
+      "category": "other",
+      "date": "2026-03-28",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-03-goal-emergency",
+      "description": "Savings - Emergency Fund",
+      "amount": 100.0,
+      "category": "emergency",
+      "date": "2026-03-05",
+      "type": "saving"
+    },
+    {
+      "id": "tx-2026-03-goal-baby",
+      "description": "Savings - Baby Preparation",
+      "amount": 100.0,
+      "category": "baby",
+      "date": "2026-03-05",
+      "type": "saving"
+    },
+    {
+      "id": "tx-2026-03-goal-education",
+      "description": "Savings - Career Development",
+      "amount": 50.0,
+      "category": "education",
+      "date": "2026-03-05",
+      "type": "saving"
+    },
+    {
+      "id": "tx-2026-03-goal-investment",
+      "description": "Savings - Debt Repayment / Investments",
+      "amount": 100.0,
+      "category": "investment",
+      "date": "2026-03-05",
+      "type": "saving"
+    },
+    {
+      "id": "tx-2026-03-goal-travel",
+      "description": "Savings - Travel savings",
+      "amount": 200.0,
+      "category": "travel",
+      "date": "2026-03-05",
+      "type": "saving"
+    },
+    {
+      "id": "tx-2026-03-extra-0",
+      "description": "Nissim Hospital - Appointments",
+      "amount": 50.0,
+      "category": "medical",
+      "date": "2026-03-15",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-03-extra-1",
+      "description": "Nissim Hospital - Medicines",
+      "amount": 33.0,
+      "category": "medical",
+      "date": "2026-03-22",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-04-housing",
+      "description": "Rent & Utilities",
+      "amount": 730.0,
+      "category": "housing",
+      "date": "2026-04-01",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-04-groceries",
+      "description": "Groceries",
+      "amount": 350.0,
+      "category": "groceries",
+      "date": "2026-04-03",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-04-transport",
+      "description": "Transport",
+      "amount": 60.0,
+      "category": "transport",
+      "date": "2026-04-10",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-04-utilities",
+      "description": "Phone & Internet",
+      "amount": 16.0,
+      "category": "utilities",
+      "date": "2026-04-05",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-04-insurance",
+      "description": "Health Insurance",
+      "amount": 30.0,
+      "category": "insurance",
+      "date": "2026-04-02",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-04-contributions",
+      "description": "Tithe",
+      "amount": 180.0,
+      "category": "contributions",
+      "date": "2026-04-10",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-04-debt",
+      "description": "DL (Debt/Loan)",
+      "amount": 120.0,
+      "category": "debt",
+      "date": "2026-04-08",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-04-personal",
+      "description": "Gym for wife",
+      "amount": 40.0,
+      "category": "personal",
+      "date": "2026-04-12",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-04-entertainment",
+      "description": "Entertainment",
+      "amount": 20.0,
+      "category": "entertainment",
+      "date": "2026-04-18",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-04-shopping",
+      "description": "Clothes, beauty, hobbies",
+      "amount": 50.0,
+      "category": "shopping",
+      "date": "2026-04-22",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-04-dining",
+      "description": "Dining out",
+      "amount": 50.0,
+      "category": "dining",
+      "date": "2026-04-15",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-04-personal",
+      "description": "Couple time / surprises",
+      "amount": 50.0,
+      "category": "personal",
+      "date": "2026-04-20",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-04-other",
+      "description": "Flexible buffer",
+      "amount": 100.0,
+      "category": "other",
+      "date": "2026-04-28",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-04-goal-emergency",
+      "description": "Savings - Emergency Fund",
+      "amount": 100.0,
+      "category": "emergency",
+      "date": "2026-04-05",
+      "type": "saving"
+    },
+    {
+      "id": "tx-2026-04-goal-baby",
+      "description": "Savings - Baby Preparation",
+      "amount": 100.0,
+      "category": "baby",
+      "date": "2026-04-05",
+      "type": "saving"
+    },
+    {
+      "id": "tx-2026-04-goal-education",
+      "description": "Savings - Career Development",
+      "amount": 50.0,
+      "category": "education",
+      "date": "2026-04-05",
+      "type": "saving"
+    },
+    {
+      "id": "tx-2026-04-goal-investment",
+      "description": "Savings - Debt Repayment / Investments",
+      "amount": 100.0,
+      "category": "investment",
+      "date": "2026-04-05",
+      "type": "saving"
+    },
+    {
+      "id": "tx-2026-04-goal-travel",
+      "description": "Savings - Travel savings",
+      "amount": 200.0,
+      "category": "travel",
+      "date": "2026-04-05",
+      "type": "saving"
+    },
+    {
+      "id": "tx-2026-04-extra-0",
+      "description": "Burial of Papa - Flight Tickets",
+      "amount": 1750.0,
+      "category": "other",
+      "date": "2026-04-10",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-04-extra-1",
+      "description": "Burial of Papa - Travel Cash",
+      "amount": 300.0,
+      "category": "other",
+      "date": "2026-04-12",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-05-housing",
+      "description": "Rent & Utilities",
+      "amount": 730.0,
+      "category": "housing",
+      "date": "2026-05-01",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-05-groceries",
+      "description": "Groceries",
+      "amount": 350.0,
+      "category": "groceries",
+      "date": "2026-05-03",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-05-transport",
+      "description": "Transport",
+      "amount": 60.0,
+      "category": "transport",
+      "date": "2026-05-10",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-05-utilities",
+      "description": "Phone & Internet",
+      "amount": 16.0,
+      "category": "utilities",
+      "date": "2026-05-05",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-05-insurance",
+      "description": "Health Insurance",
+      "amount": 30.0,
+      "category": "insurance",
+      "date": "2026-05-02",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-05-contributions",
+      "description": "Tithe",
+      "amount": 180.0,
+      "category": "contributions",
+      "date": "2026-05-10",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-05-debt",
+      "description": "DL (Debt/Loan)",
+      "amount": 120.0,
+      "category": "debt",
+      "date": "2026-05-08",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-05-personal",
+      "description": "Gym for wife",
+      "amount": 40.0,
+      "category": "personal",
+      "date": "2026-05-12",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-05-entertainment",
+      "description": "Entertainment",
+      "amount": 20.0,
+      "category": "entertainment",
+      "date": "2026-05-18",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-05-shopping",
+      "description": "Clothes, beauty, hobbies",
+      "amount": 50.0,
+      "category": "shopping",
+      "date": "2026-05-22",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-05-dining",
+      "description": "Dining out",
+      "amount": 50.0,
+      "category": "dining",
+      "date": "2026-05-15",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-05-personal",
+      "description": "Couple time / surprises",
+      "amount": 50.0,
+      "category": "personal",
+      "date": "2026-05-20",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-05-other",
+      "description": "Flexible buffer",
+      "amount": 100.0,
+      "category": "other",
+      "date": "2026-05-28",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-05-goal-emergency",
+      "description": "Savings - Emergency Fund",
+      "amount": 100.0,
+      "category": "emergency",
+      "date": "2026-05-05",
+      "type": "saving"
+    },
+    {
+      "id": "tx-2026-05-goal-baby",
+      "description": "Savings - Baby Preparation",
+      "amount": 100.0,
+      "category": "baby",
+      "date": "2026-05-05",
+      "type": "saving"
+    },
+    {
+      "id": "tx-2026-05-goal-education",
+      "description": "Savings - Career Development",
+      "amount": 50.0,
+      "category": "education",
+      "date": "2026-05-05",
+      "type": "saving"
+    },
+    {
+      "id": "tx-2026-05-goal-investment",
+      "description": "Savings - Debt Repayment / Investments",
+      "amount": 100.0,
+      "category": "investment",
+      "date": "2026-05-05",
+      "type": "saving"
+    },
+    {
+      "id": "tx-2026-05-goal-travel",
+      "description": "Savings - Travel savings",
+      "amount": 200.0,
+      "category": "travel",
+      "date": "2026-05-05",
+      "type": "saving"
+    },
+    {
+      "id": "tx-2026-05-extra-0",
+      "description": "Travel to Tallinn - Flight Tickets",
+      "amount": 20.0,
+      "category": "other",
+      "date": "2026-05-26",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-05-extra-1",
+      "description": "Travel to Tallinn - Apartment Rent",
+      "amount": 64.0,
+      "category": "other",
+      "date": "2026-05-27",
+      "type": "expense"
+    },
+    {
+      "id": "tx-2026-05-extra-2",
+      "description": "Travel to Tallinn - Food & Transport",
+      "amount": 120.0,
+      "category": "other",
+      "date": "2026-05-28",
+      "type": "expense"
+    }
+  ]
+}
